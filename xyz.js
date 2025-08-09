@@ -1,0 +1,1 @@
+console.log("learning how to use require function");
